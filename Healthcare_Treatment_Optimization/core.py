@@ -1,5 +1,7 @@
 import numpy as np
 
+import utils.transport
+import utils.session
 def treatment_optimization_step(patient_vitals, dosage_history, model_weights):
     # Healthcare RL: Deciding optimal drug dosage over time
     # State = Heart rate, Blood pressure, Oxygen levels
